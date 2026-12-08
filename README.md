@@ -6,3 +6,10 @@
 """les commandes, depuis le dossier ouvert dans VS Code"""
 ## Lancer
 """la commande, et la sortie qu'on doit obtenir"""
+## Résultats
+Niveaux : 2
+
+| Niveau | Établissements | IPS moyen | IPS min | IPS max |
+|---------|---------------:|----------:|---------:|---------:|
+| collèges | 173 | 110.8 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 69.6 | 153.3 |
